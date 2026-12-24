@@ -1,0 +1,52 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.vibeplayer.android"
+4    android:versionCode="3"
+5    android:versionName="1.2" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:2:5-67
+11-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:2:22-64
+12
+13    <application
+13-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:3:5-7:19
+14        android:allowBackup="true"
+14-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:3:18-44
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:icon="@drawable/ic_vibeplayer"
+17-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:3:72-110
+18        android:label="VibePlayer"
+18-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:3:45-71
+19        android:roundIcon="@drawable/ic_vibeplayer"
+19-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:3:111-154
+20        android:theme="@style/AppTheme"
+20-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:3:155-186
+21        android:usesCleartextTraffic="false" >
+21-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:3:187-223
+22        <activity
+22-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:4:9-6:20
+23            android:name="com.vibeplayer.android.MainActivity"
+23-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:4:19-47
+24            android:configChanges="orientation|screenSize"
+24-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:4:48-94
+25            android:exported="true" >
+25-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:4:95-118
+26            <intent-filter>
+26-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:5:13-154
+27                <action android:name="android.intent.action.MAIN" />
+27-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:5:28-79
+27-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:5:36-77
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:5:79-138
+29-->C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\src\main\AndroidManifest.xml:5:89-136
+30            </intent-filter>
+31        </activity>
+32    </application>
+33
+34</manifest>

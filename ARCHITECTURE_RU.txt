@@ -1,0 +1,21 @@
+Архитектура VibePlayer Android
+==============================
+
+UI (MainActivity)
+  |-- медиатека: ACTION_OPEN_DOCUMENT + сохранённые content URI
+  |-- проигрыватель: Android MediaPlayer
+  |-- эквалайзер: Android AudioEffect Equalizer (10 полос устройства)
+  |-- плейлисты / поиск / сортировка / lyrics.ovh
+  |
+  +--> SharedPreferences (локальное состояние и JSON медиатеки/плейлистов)
+  |
+  +--> SupabaseSync (дополнительное удалённое зеркало)
+         |-- Auth anonymous user token
+         |-- REST API /tracks
+         |-- REST API /playlists
+         +-- REST API /playlist_tracks
+
+Локальное хранилище не заменяется удалённой БД. Воспроизведение всегда использует
+локальные аудиофайлы. В облако отправляются метаданные и структура плейлистов.
+Десктопный клиент на данном этапе не дорабатывался, поэтому обмен Desktop ↔ Android
+потребует отдельной реализации на стороне Desktop.

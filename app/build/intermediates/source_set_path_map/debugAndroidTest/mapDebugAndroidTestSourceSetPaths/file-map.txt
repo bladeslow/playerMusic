@@ -1,0 +1,4 @@
+com.vibeplayer.android.test.app-androidTest-0 C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\build\generated\res\resValues\androidTest\debug
+com.vibeplayer.android.test.app-mergeDebugAndroidTestResources-1 C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.vibeplayer.android.test.app-mergeDebugAndroidTestResources-2 C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.vibeplayer.android.test.app-debugAndroidTest-3 C:\Users\Administrator\Desktop\fasf\VibePlayerAndroid\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
